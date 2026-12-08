@@ -1,6 +1,6 @@
 Retail Giant – Sales Forecasting Using Time Series Analysis
 
-Project Overview
+##Project Overview
 
 This project focuses on analysing historical sales data and developing time series forecasting models to predict future sales for an international online retail business.
 
@@ -8,7 +8,7 @@ The primary objective is to identify the most consistent market segment and deve
 
 The analysis uses the Global Superstore dataset, covering multiple geographical markets and customer segments.
 
-Business Objectives
+##Business Objectives
 
 Analyse historical retail sales trends.
 
